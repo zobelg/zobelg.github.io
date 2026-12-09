@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSE 654 Quiz 4: APA 7 Citation and Quotation</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+:root{--bg:#F3EDF7;--surface:#FFFFFF;--ink:#23113A;--accent:#5B2A86;--accent2:#0A5C60;--ok:#0B5D2A;--bad:#8A1C1C}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:0 1rem 4rem}
+h1,h2,h3{line-height:1.25}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.band{position:relative;height:7.5rem;background:var(--ink);overflow:hidden}
+.band span{position:absolute;display:block}
+.band .a{left:-2%;top:-20%;width:34%;height:150%;background:#5B2A86;clip-path:polygon(0 0,100% 12%,70% 100%,8% 86%)}
+.band .b{left:24%;top:-10%;width:30%;height:140%;background:#E0701B;clip-path:polygon(18% 0,100% 30%,60% 100%,0 70%)}
+.band .c{left:48%;top:0;width:30%;height:120%;background:#0A8A8F;clip-path:polygon(0 20%,80% 0,100% 80%,30% 100%)}
+.band .d{left:72%;top:-15%;width:32%;height:150%;background:#D43F6B;clip-path:polygon(25% 0,100% 0,100% 100%,0 85%)}
+.band .e{left:38%;top:18%;width:16%;height:64%;background:var(--bg);clip-path:polygon(50% 0,100% 60%,40% 100%,0 35%)}
+header.top{padding:1.5rem 0 .5rem}
+.kicker{font-weight:700;color:var(--accent);margin:0}
+h1{font-size:2rem;margin:.25rem 0 .75rem}
+.card{background:var(--surface);border:2px solid var(--ink);border-radius:.5rem;padding:1.1rem 1.25rem;margin:1.25rem 0}
+.card.plain{border-left:.6rem solid var(--accent2)}
+label.name{display:block;font-weight:700;margin-bottom:.3rem}
+input[type=text]{font:inherit;color:var(--ink);background:var(--surface);border:2px solid var(--ink);border-radius:.35rem;padding:.5rem .6rem;width:100%;max-width:24rem}
+fieldset{border:2px solid var(--ink);border-radius:.5rem;background:var(--surface);margin:1.5rem 0;padding:1rem 1.25rem 1.1rem;min-width:0}
+legend{font-weight:700;padding:0 .4rem;font-size:1.125rem}
+.tag{display:inline-block;font-size:1rem;font-weight:700;color:var(--accent2);margin:0 0 .25rem}
+.stem{margin:.1rem 0 .8rem;font-weight:600}
+.opt{display:flex;gap:.7rem;align-items:flex-start;padding:.65rem .7rem;border:2px solid transparent;border-radius:.4rem;margin:.3rem 0;cursor:pointer}
+.opt:hover{border-color:var(--accent)}
+.opt input{flex:none;width:1.35rem;height:1.35rem;margin:.2rem 0 0;accent-color:var(--accent)}
+.opt .txt{flex:1;min-width:0;overflow-wrap:anywhere}
+.opt .ltr{font-weight:700;flex:none}
+.opt.right{border-color:var(--ok);border-style:solid}
+.opt.wrong{border-color:var(--bad);border-style:dashed}
+.why{display:block;margin-top:.35rem;font-size:1.0625rem}
+.why b.ok{color:var(--ok)} .why b.no{color:var(--bad)}
+.verdict{font-weight:700;margin:.6rem 0 0}
+.verdict.ok{color:var(--ok)} .verdict.no{color:var(--bad)}
+button{font:inherit;font-weight:700;color:#fff;background:var(--accent);border:2px solid var(--accent);border-radius:.4rem;padding:.75rem 1.4rem;cursor:pointer;min-height:2.75rem}
+button.alt{background:var(--surface);color:var(--accent)}
+button:hover{filter:brightness(1.15)}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0}
+#msg{font-weight:700;color:var(--bad)}
+#result{border-width:4px}
+#result h2{margin:.1rem 0 .4rem;font-size:1.5rem}
+.score{font-size:2.6rem;font-weight:800;line-height:1.1;margin:.2rem 0;color:var(--accent)}
+table{border-collapse:collapse;width:100%;margin:.8rem 0 .3rem}
+caption{text-align:left;font-weight:700;padding-bottom:.3rem}
+th,td{text-align:left;padding:.4rem .6rem;border-bottom:1px solid var(--ink)}
+td.num,th.num{text-align:right;white-space:nowrap}
+.small{font-size:1rem}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="band" aria-hidden="true"><span class="a"></span><span class="b"></span><span class="c"></span><span class="d"></span><span class="e"></span></div>
+<main>
+<header class="top">
+<p class="kicker">CSE 654 · Winter 2027 · Week 1 self-check</p>
+<h1>Quiz 4: APA 7 Citation and Quotation</h1>
+<p>This quiz follows the seventh edition of the <em>Publication Manual of the American Psychological Association</em> (2020). Most questions are about quotations: citing them, working them into your sentences, and formatting block quotations. Every author, study, and DOI in the examples is invented for practice.</p>
+</header>
+
+<section class="card plain" aria-labelledby="how">
+<h2 id="how" style="margin-top:0;font-size:1.3rem">How this quiz works</h2>
+<ul>
+<li>There are 20 questions. Each has four choices and one correct answer.</li>
+<li>There is no time limit. Answer every question, then select <strong>Submit my answers</strong>.</li>
+<li>Your score appears at the top of the page. Take a screenshot of the score summary and submit it to the private Canvas assignment.</li>
+<li>The score is only a snapshot of what you know now. It does not change your course grade.</li>
+<li>Nothing you enter is saved or sent anywhere. If you reload the page, the quiz starts over with the answers in a new order.</li>
+</ul>
+</section>
+
+<section id="result" class="card" tabindex="-1" hidden aria-labelledby="rh">
+<h2 id="rh">Score summary</h2>
+<p style="margin:0"><strong>Quiz 4: APA 7 Citation and Quotation</strong></p>
+<p class="score" id="scoreline"></p>
+<p id="who" style="margin:.2rem 0"></p>
+<table><caption>Score by skill</caption><thead><tr><th scope="col">Skill</th><th scope="col" class="num">Correct</th></tr></thead><tbody id="bytag"></tbody></table>
+<p class="small">Screenshot this box for Canvas. Then scroll down to read the explanation for each question.</p>
+</section>
+
+<form id="quiz" novalidate>
+<div class="card">
+<label class="name" for="nm">Your name or initials (optional, so your screenshot is labeled)</label>
+<input type="text" id="nm" autocomplete="off">
+</div>
+<div id="qs"></div>
+<p id="msg" role="alert"></p>
+<div class="actions">
+<button type="submit" id="submit">Submit my answers</button>
+<button type="button" class="alt" id="again" hidden>Start over with a new answer order</button>
+</div>
+</form>
+<p class="small">Colors: Orphism (Robert and Sonia Delaunay): violets, teals, and oranges. Draft v0.1.</p>
+<noscript><p><strong>This quiz needs JavaScript. Please turn it on in your browser and reload the page.</strong></p></noscript>
+</main>
+<script>
+const QUIZ = {"title": "Quiz 4: APA 7 Citation and Quotation", "questions": [{"tag": "In-text citation basics", "stem": "Which sentence has a correct parenthetical citation for a paraphrase of a work by one author?", "options": [{"t": "Captions support comprehension (Rivera, 2021).", "w": "A parenthetical citation gives the author’s last name, a comma, and the year.", "c": true}, {"t": "Captions support comprehension (Rivera 2021).", "w": "The comma between the name and the year is missing.", "c": false}, {"t": "Captions support comprehension (Rivera, p. 2021).", "w": "“p.” marks a page number. It does not go before the year.", "c": false}, {"t": "Captions support comprehension (M. Rivera, 2021).", "w": "In-text citations use the last name only, without initials.", "c": false}]}, {"tag": "In-text citation basics", "stem": "Which sentence has a correct narrative citation?", "options": [{"t": "Rivera (2021) found that captions support comprehension.", "w": "In a narrative citation, the name is part of the sentence and the year follows it in parentheses.", "c": true}, {"t": "Rivera, 2021, found that captions support comprehension.", "w": "The year must be in parentheses.", "c": false}, {"t": "(Rivera) 2021 found that captions support comprehension.", "w": "The name and the year are reversed: the year goes in parentheses, not the name.", "c": false}, {"t": "Rivera found that captions support comprehension 2021.", "w": "The year is not in parentheses and is separated from the name.", "c": false}]}, {"tag": "In-text citation basics", "stem": "Which is the correct parenthetical citation for a work by two authors, Rivera and Okafor?", "options": [{"t": "(Rivera &amp; Okafor, 2021)", "w": "Inside parentheses, an ampersand (&amp;) joins two authors’ names.", "c": true}, {"t": "(Rivera and Okafor, 2021)", "w": "“And” is used in the running sentence. Inside parentheses, APA uses “&amp;.”", "c": false}, {"t": "(Rivera, Okafor, 2021)", "w": "The ampersand between the two names is missing.", "c": false}, {"t": "(Rivera et al., 2021)", "w": "“Et al.” is for three or more authors. With two authors, name both every time.", "c": false}]}, {"tag": "In-text citation basics", "stem": "Which is the correct narrative citation for the same two authors?", "options": [{"t": "Rivera and Okafor (2021) reported similar results.", "w": "In the running sentence, the word “and” joins the two names.", "c": true}, {"t": "Rivera &amp; Okafor (2021) reported similar results.", "w": "The ampersand is used only inside parentheses.", "c": false}, {"t": "Rivera et al. (2021) reported similar results.", "w": "“Et al.” is for three or more authors.", "c": false}, {"t": "Rivera, Okafor (2021) reported similar results.", "w": "The word “and” between the two names is missing.", "c": false}]}, {"tag": "In-text citation basics", "stem": "A 2022 article was written by Rivera, Okafor, and Lindqvist. How do you cite it in parentheses the FIRST time?", "options": [{"t": "(Rivera et al., 2022)", "w": "For three or more authors, APA 7 uses the first author plus “et al.” in every citation, including the first.", "c": true}, {"t": "(Rivera, Okafor, &amp; Lindqvist, 2022)", "w": "Listing all three names on first citation was the sixth edition rule. APA 7 dropped it.", "c": false}, {"t": "(Rivera et al, 2022)", "w": "“Al.” is an abbreviation and needs a period.", "c": false}, {"t": "(Rivera and others, 2022)", "w": "APA uses the abbreviation “et al.,” not “and others.”", "c": false}]}, {"tag": "Citing quotations", "stem": "Which sentence cites a direct quotation correctly?", "options": [{"t": "Captions are “a form of interpretation” (Rivera, 2021, p. 14).", "w": "A direct quotation needs the author, the year, and the page number.", "c": true}, {"t": "Captions are “a form of interpretation” (Rivera, 2021).", "w": "The page number is missing. Quotations need one.", "c": false}, {"t": "Captions are “a form of interpretation” (Rivera, 2021, 14).", "w": "The abbreviation “p.” is missing before the page number.", "c": false}, {"t": "Captions are “a form of interpretation” (Rivera, p. 14).", "w": "The year is missing.", "c": false}]}, {"tag": "Citing quotations", "stem": "A quotation begins on page 14 and ends on page 15. Which citation is correct?", "options": [{"t": "(Rivera, 2021, pp. 14–15)", "w": "“pp.” is the abbreviation for more than one page.", "c": true}, {"t": "(Rivera, 2021, p. 14–15)", "w": "“p.” is for a single page. A range needs “pp.”", "c": false}, {"t": "(Rivera, 2021, pgs. 14–15)", "w": "“pgs.” is not an APA abbreviation.", "c": false}, {"t": "(Rivera, 2021, pages 14–15)", "w": "APA abbreviates the word in citations: “pp.”", "c": false}]}, {"tag": "Citing quotations", "stem": "A short quotation ends your sentence. Where does the period go?", "options": [{"t": "Captions are “a form of interpretation” (Rivera, 2021, p. 14).", "w": "The period goes after the closing parenthesis of the citation.", "c": true}, {"t": "Captions are “a form of interpretation.” (Rivera, 2021, p. 14)", "w": "The period comes before the citation, which leaves the citation outside the sentence.", "c": false}, {"t": "Captions are “a form of interpretation.” (Rivera, 2021, p. 14).", "w": "There are two periods. Only the one after the citation is needed.", "c": false}, {"t": "Captions are “a form of interpretation (Rivera, 2021, p. 14)”.", "w": "The citation is inside the quotation marks. It is not part of the quoted words.", "c": false}]}, {"tag": "Citing quotations", "stem": "Which narrative citation of a short quotation is correct?", "options": [{"t": "Rivera (2021) described captions as “a form of interpretation” (p. 14).", "w": "The year follows the name, and the page number follows the quotation.", "c": true}, {"t": "Rivera described captions as “a form of interpretation” (2021, 14).", "w": "The year should follow the author’s name, and “p.” is missing.", "c": false}, {"t": "Rivera (2021, p. 14) described captions as a form of interpretation.", "w": "The exact words have no quotation marks around them.", "c": false}, {"t": "Rivera (p. 14) described captions as “a form of interpretation” (2021).", "w": "The year and the page number are reversed.", "c": false}]}, {"tag": "Citing quotations", "stem": "You quote a webpage that has no page numbers. Which citation is correct?", "options": [{"t": "(Rivera, 2021, para. 4)", "w": "With no page numbers, give another locator, such as a paragraph number or a section name.", "c": true}, {"t": "(Rivera, 2021, p. 0)", "w": "There is no page 0. Do not invent page numbers.", "c": false}, {"t": "(Rivera, 2021, n.p.)", "w": "“n.p.” is not an APA locator.", "c": false}, {"t": "(Rivera, 2021)", "w": "A quotation needs a locator so readers can find the exact words.", "c": false}]}, {"tag": "Block quotations", "stem": "How long must a quotation be before APA requires the block quotation format?", "options": [{"t": "40 words or more", "w": "APA sets the line at 40 words: 39 or fewer is a short quotation, and 40 or more is a block.", "c": true}, {"t": "20 words or more", "w": "A 20-word quotation is a short quotation and stays in the sentence.", "c": false}, {"t": "100 words or more", "w": "The line is 40 words, not 100.", "c": false}, {"t": "Any quotation longer than one sentence", "w": "APA counts words, not sentences.", "c": false}]}, {"tag": "Block quotations", "stem": "How is a block quotation formatted?", "options": [{"t": "Start it on a new line, indent the whole block 0.5 in., and use no quotation marks.", "w": "The indentation shows that the words are quoted, so quotation marks are not used.", "c": true}, {"t": "Keep it inside the paragraph, in quotation marks and italics.", "w": "A block quotation starts on a new line and uses neither quotation marks nor italics.", "c": false}, {"t": "Start it on a new line, center it, and put it in quotation marks.", "w": "A block quotation is indented from the left, not centered, and has no quotation marks.", "c": false}, {"t": "Start it on a new line, indent it 0.5 in., and put it in quotation marks and bold.", "w": "A block quotation has no quotation marks and is not bold.", "c": false}]}, {"tag": "Block quotations", "stem": "At the end of a block quotation, where does the period go?", "options": [{"t": "After the last quoted word and before the citation, with no period after the citation.", "w": "In a block quotation, the citation follows the quotation’s final punctuation.", "c": true}, {"t": "After the citation’s closing parenthesis, as in a short quotation.", "w": "That is the rule for short quotations. Block quotations are the reverse.", "c": false}, {"t": "In both places: after the last quoted word and after the citation.", "w": "No period follows the citation in a block quotation.", "c": false}, {"t": "Nowhere. Block quotations do not end with a period.", "w": "The quotation keeps its own final punctuation.", "c": false}]}, {"tag": "Integrating quotations", "stem": "Which option works the quotation into a sentence the writer wrote?", "options": [{"t": "As Rivera (2021) explained, captions are “a form of interpretation” (p. 14).", "w": "The writer’s own words introduce the quotation, and the quotation completes the sentence.", "c": true}, {"t": "Captions matter. “A form of interpretation” (Rivera, 2021, p. 14).", "w": "The quotation is dropped in as a fragment with none of the writer’s words around it.", "c": false}, {"t": "“A form of interpretation.” Captions matter (Rivera, 2021, p. 14).", "w": "The quotation stands alone, and the citation is attached to a different sentence.", "c": false}, {"t": "Rivera (2021). “A form of interpretation” (p. 14).", "w": "Neither part is a sentence, and the quotation is not introduced.", "c": false}]}, {"tag": "Integrating quotations", "stem": "You leave out several words from the middle of a quoted sentence. How do you show the omission?", "options": [{"t": "With an ellipsis ( . . . )", "w": "An ellipsis marks the place where words were left out.", "c": true}, {"t": "With square brackets [ ]", "w": "Square brackets mark words you added, not words you removed.", "c": false}, {"t": "With three asterisks", "w": "APA does not use asterisks to mark omitted words.", "c": false}, {"t": "With an em dash (—)", "w": "A dash does not mark omitted words in a quotation.", "c": false}]}, {"tag": "Integrating quotations", "stem": "You add a word of your own inside a quotation to make it clear. How do you mark the added word?", "options": [{"t": "With square brackets: “they [the captioners] decide”", "w": "Square brackets show that the words inside are yours, not the original author’s.", "c": true}, {"t": "With parentheses: “they (the captioners) decide”", "w": "Parentheses could be part of the original text, so readers cannot tell the words were added.", "c": false}, {"t": "With an ellipsis: “they . . . the captioners decide”", "w": "An ellipsis marks omitted words, not added words.", "c": false}, {"t": "With italics: “they <em>the captioners<\/em> decide”", "w": "Italics show emphasis. They do not show that words were added.", "c": false}]}, {"tag": "In-text citation basics", "stem": "Which citation of three works in one set of parentheses is correct?", "options": [{"t": "(Lindqvist, 2019; Okafor, 2023; Rivera, 2021)", "w": "The works are in alphabetical order by first author and are separated by semicolons.", "c": true}, {"t": "(Rivera, 2021; Okafor, 2023; Lindqvist, 2019)", "w": "The works are not in alphabetical order.", "c": false}, {"t": "(Lindqvist, 2019, Okafor, 2023, Rivera, 2021)", "w": "Semicolons, not commas, separate different works.", "c": false}, {"t": "(Lindqvist, 2019 &amp; Okafor, 2023 &amp; Rivera, 2021)", "w": "An ampersand joins co-authors of one work. It does not join separate works.", "c": false}]}, {"tag": "In-text citation basics", "stem": "You read Rivera (2021), who discusses a 1998 study by Okafor. You could not get Okafor’s study yourself. How do you cite Okafor’s idea?", "options": [{"t": "(Okafor, 1998, as cited in Rivera, 2021)", "w": "Name the original work, then “as cited in” and the source you actually read. Only Rivera goes in your reference list.", "c": true}, {"t": "(Okafor, 1998)", "w": "This claims that you read Okafor’s study, which you did not.", "c": false}, {"t": "(Rivera, 2021, citing Okafor)", "w": "The APA wording is “as cited in,” with the original work named first.", "c": false}, {"t": "(Okafor, 1998; Rivera, 2021)", "w": "This presents two works that you read separately, which is not what happened.", "c": false}]}, {"tag": "Reference list", "stem": "How is an APA reference list set up?", "options": [{"t": "It starts on a new page labeled “References” (centered, bold), in alphabetical order by first author’s last name, with a 0.5-in. hanging indent.", "w": "This matches every APA requirement for the label, the order, and the indentation.", "c": true}, {"t": "It starts on a new page labeled “Works Cited,” in alphabetical order, with a hanging indent.", "w": "“Works Cited” is the MLA label. APA uses “References.”", "c": false}, {"t": "It is labeled “Bibliography” and is numbered in the order the sources appear in the paper.", "w": "APA uses “References” and alphabetical order, not numbering.", "c": false}, {"t": "It is labeled “References,” in order of publication year, with the first line of each entry indented.", "w": "Entries go in alphabetical order, and the indent is hanging: every line after the first is indented.", "c": false}]}, {"tag": "Reference list", "stem": "Which reference list entry for a journal article is correct?", "options": [{"t": "Rivera, M. L. (2021). Captions as interpretation in online courses. <em>Journal of Invented Examples, 12<\/em>(3), 10–25. https://doi.org/10.0000/example", "w": "Initials for the author, the year after the author, the article title in sentence case, the journal name and volume in italics, and the DOI as a link with no period after it.", "c": true}, {"t": "Rivera, M. L. (2021). Captions As Interpretation In Online Courses. <em>Journal of Invented Examples, 12<\/em>(3), 10–25. https://doi.org/10.0000/example", "w": "The article title is in title case. APA uses sentence case for article titles.", "c": false}, {"t": "Rivera, Maria L. Captions as interpretation in online courses. <em>Journal of Invented Examples, 12<\/em>(3), 10–25. (2021). https://doi.org/10.0000/example", "w": "The first name is spelled out, and the year is at the end. APA uses initials, with the year right after the author.", "c": false}, {"t": "Rivera, M. L. (2021). “Captions as interpretation in online courses.” <em>Journal of Invented Examples, 12<\/em>(3), 10–25. Retrieved from doi:10.0000/example.", "w": "The article title is in quotation marks, and the DOI uses an old format. APA 7 uses no quotation marks and the https://doi.org/ form.", "c": false}]}]};
+const L = "ABCD";
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+// Balanced answer key: each of the four positions holds the correct answer about equally often,
+// and the same position never comes up more than twice in a row.
+function positions(n){
+  for(let tries=0;tries<200;tries++){
+    const p=[];for(let i=0;i<n;i++)p.push(i%4);
+    const off=Math.floor(Math.random()*4);for(let i=0;i<n;i++)p[i]=(p[i]+off)%4;
+    shuffle(p);
+    let ok=true;for(let i=2;i<n;i++)if(p[i]===p[i-1]&&p[i]===p[i-2]){ok=false;break}
+    if(ok)return p;
+  }
+  return shuffle([...Array(n).keys()].map(i=>i%4));
+}
+let order=[];
+function render(){
+  const pos=positions(QUIZ.questions.length), box=document.getElementById("qs");
+  box.innerHTML="";order=[];
+  QUIZ.questions.forEach((q,qi)=>{
+    const wrong=shuffle(q.options.filter(o=>!o.c)), right=q.options.find(o=>o.c), opts=[];
+    for(let k=0;k<4;k++)opts.push(k===pos[qi]?right:wrong.pop());
+    order.push(opts);
+    const fs=document.createElement("fieldset");fs.id="q"+qi;
+    let h=`<legend>Question ${qi+1} of ${QUIZ.questions.length}</legend><p class="tag">Skill: ${q.tag}</p><p class="stem" id="s${qi}">${q.stem}</p><div role="radiogroup" aria-labelledby="s${qi}">`;
+    opts.forEach((o,k)=>{h+=`<label class="opt" id="o${qi}_${k}"><input type="radio" name="q${qi}" value="${k}"><span class="ltr">${L[k]}.</span><span class="txt">${o.t}<span class="why" hidden></span></span></label>`});
+    h+=`</div><p class="verdict" hidden></p>`;
+    fs.innerHTML=h;box.appendChild(fs);
+  });
+}
+function grade(e){
+  e.preventDefault();
+  const msg=document.getElementById("msg"), n=QUIZ.questions.length, picks=[], missing=[];
+  for(let i=0;i<n;i++){const c=document.querySelector(`input[name=q${i}]:checked`);picks.push(c?+c.value:-1);if(!c)missing.push(i+1)}
+  if(missing.length){msg.textContent="Please answer every question before you submit. Still unanswered: "+missing.join(", ")+".";document.querySelector(`input[name=q${missing[0]-1}]`).focus();return}
+  msg.textContent="";
+  let score=0;const tags={};
+  QUIZ.questions.forEach((q,i)=>{
+    const opts=order[i], good=opts[picks[i]].c;if(good)score++;
+    tags[q.tag]=tags[q.tag]||[0,0];tags[q.tag][1]++;if(good)tags[q.tag][0]++;
+    opts.forEach((o,k)=>{
+      const el=document.getElementById(`o${i}_${k}`), why=el.querySelector(".why");
+      el.querySelector("input").disabled=true;
+      if(o.c){el.classList.add("right");why.innerHTML=`<b class="ok">✓ Correct answer.</b> ${o.w}`;why.hidden=false}
+      else if(k===picks[i]){el.classList.add("wrong");why.innerHTML=`<b class="no">✗ Your answer. Not correct.</b> ${o.w}`;why.hidden=false}
+      else{why.innerHTML=`<b>Not correct.</b> ${o.w}`;why.hidden=false}
+    });
+    const v=document.querySelector(`#q${i} .verdict`);v.hidden=false;v.className="verdict "+(good?"ok":"no");
+    v.textContent=good?`✓ You answered this correctly (${L[picks[i]]}).`:`✗ You chose ${L[picks[i]]}. The correct answer is ${L[opts.findIndex(o=>o.c)]}.`;
+  });
+  document.getElementById("scoreline").textContent=`${score} out of ${n} (${Math.round(score/n*100)}%)`;
+  const nm=document.getElementById("nm").value.trim(), d=new Date();
+  document.getElementById("who").textContent=(nm?nm+" · ":"")+"Completed "+d.toLocaleDateString(undefined,{year:"numeric",month:"long",day:"numeric"})+" at "+d.toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"});
+  document.getElementById("bytag").innerHTML=Object.entries(tags).map(([t,[a,b]])=>`<tr><th scope="row">${t}</th><td class="num">${a} of ${b}</td></tr>`).join("");
+  document.getElementById("nm").disabled=true;
+  document.getElementById("submit").hidden=true;document.getElementById("again").hidden=false;
+  const r=document.getElementById("result");r.hidden=false;r.scrollIntoView();r.focus();
+}
+function reset(){
+  document.getElementById("result").hidden=true;document.getElementById("submit").hidden=false;document.getElementById("again").hidden=true;
+  document.getElementById("nm").disabled=false;render();window.scrollTo(0,0);document.querySelector("h1").scrollIntoView();
+}
+document.getElementById("quiz").addEventListener("submit",grade);
+document.getElementById("again").addEventListener("click",reset);
+render();
+</script>
+</body>
+</html>

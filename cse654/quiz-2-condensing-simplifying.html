@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSE 654 Quiz 2: Condensing, Simplifying, and Combining</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+:root{--bg:#E6ECEF;--surface:#FBFDFE;--ink:#13212B;--accent:#1D4A66;--accent2:#3F5B4B;--ok:#0B5D2A;--bad:#8A1C1C}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:0 1rem 4rem}
+h1,h2,h3{line-height:1.25}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.band{position:relative;height:7.5rem;background:var(--ink);overflow:hidden}
+.band span{position:absolute;display:block}
+.band .a{left:-2%;top:-20%;width:34%;height:150%;background:#5E8AA3;clip-path:polygon(0 0,100% 12%,70% 100%,8% 86%)}
+.band .b{left:24%;top:-10%;width:30%;height:140%;background:#1D4A66;clip-path:polygon(18% 0,100% 30%,60% 100%,0 70%)}
+.band .c{left:48%;top:0;width:30%;height:120%;background:#8FA79A;clip-path:polygon(0 20%,80% 0,100% 80%,30% 100%)}
+.band .d{left:72%;top:-15%;width:32%;height:150%;background:#2B2F33;clip-path:polygon(25% 0,100% 0,100% 100%,0 85%)}
+.band .e{left:38%;top:18%;width:16%;height:64%;background:var(--bg);clip-path:polygon(50% 0,100% 60%,40% 100%,0 35%)}
+header.top{padding:1.5rem 0 .5rem}
+.kicker{font-weight:700;color:var(--accent);margin:0}
+h1{font-size:2rem;margin:.25rem 0 .75rem}
+.card{background:var(--surface);border:2px solid var(--ink);border-radius:.5rem;padding:1.1rem 1.25rem;margin:1.25rem 0}
+.card.plain{border-left:.6rem solid var(--accent2)}
+label.name{display:block;font-weight:700;margin-bottom:.3rem}
+input[type=text]{font:inherit;color:var(--ink);background:var(--surface);border:2px solid var(--ink);border-radius:.35rem;padding:.5rem .6rem;width:100%;max-width:24rem}
+fieldset{border:2px solid var(--ink);border-radius:.5rem;background:var(--surface);margin:1.5rem 0;padding:1rem 1.25rem 1.1rem;min-width:0}
+legend{font-weight:700;padding:0 .4rem;font-size:1.125rem}
+.tag{display:inline-block;font-size:1rem;font-weight:700;color:var(--accent2);margin:0 0 .25rem}
+.stem{margin:.1rem 0 .8rem;font-weight:600}
+.opt{display:flex;gap:.7rem;align-items:flex-start;padding:.65rem .7rem;border:2px solid transparent;border-radius:.4rem;margin:.3rem 0;cursor:pointer}
+.opt:hover{border-color:var(--accent)}
+.opt input{flex:none;width:1.35rem;height:1.35rem;margin:.2rem 0 0;accent-color:var(--accent)}
+.opt .txt{flex:1;min-width:0;overflow-wrap:anywhere}
+.opt .ltr{font-weight:700;flex:none}
+.opt.right{border-color:var(--ok);border-style:solid}
+.opt.wrong{border-color:var(--bad);border-style:dashed}
+.why{display:block;margin-top:.35rem;font-size:1.0625rem}
+.why b.ok{color:var(--ok)} .why b.no{color:var(--bad)}
+.verdict{font-weight:700;margin:.6rem 0 0}
+.verdict.ok{color:var(--ok)} .verdict.no{color:var(--bad)}
+button{font:inherit;font-weight:700;color:#fff;background:var(--accent);border:2px solid var(--accent);border-radius:.4rem;padding:.75rem 1.4rem;cursor:pointer;min-height:2.75rem}
+button.alt{background:var(--surface);color:var(--accent)}
+button:hover{filter:brightness(1.15)}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0}
+#msg{font-weight:700;color:var(--bad)}
+#result{border-width:4px}
+#result h2{margin:.1rem 0 .4rem;font-size:1.5rem}
+.score{font-size:2.6rem;font-weight:800;line-height:1.1;margin:.2rem 0;color:var(--accent)}
+table{border-collapse:collapse;width:100%;margin:.8rem 0 .3rem}
+caption{text-align:left;font-weight:700;padding-bottom:.3rem}
+th,td{text-align:left;padding:.4rem .6rem;border-bottom:1px solid var(--ink)}
+td.num,th.num{text-align:right;white-space:nowrap}
+.small{font-size:1rem}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="band" aria-hidden="true"><span class="a"></span><span class="b"></span><span class="c"></span><span class="d"></span><span class="e"></span></div>
+<main>
+<header class="top">
+<p class="kicker">CSE 654 · Winter 2027 · Week 1 self-check</p>
+<h1>Quiz 2: Condensing, Simplifying, and Combining</h1>
+<p>Condensing means cutting words without cutting meaning. Simplifying means choosing plainer words and cleaner structures. Sometimes the better revision is a more complex sentence that combines short ones and shows how the ideas relate.</p>
+</header>
+
+<section class="card plain" aria-labelledby="how">
+<h2 id="how" style="margin-top:0;font-size:1.3rem">How this quiz works</h2>
+<ul>
+<li>There are 15 questions. Each has four choices and one correct answer.</li>
+<li>There is no time limit. Answer every question, then select <strong>Submit my answers</strong>.</li>
+<li>Your score appears at the top of the page. Take a screenshot of the score summary and submit it to the private Canvas assignment.</li>
+<li>The score is only a snapshot of what you know now. It does not change your course grade.</li>
+<li>Nothing you enter is saved or sent anywhere. If you reload the page, the quiz starts over with the answers in a new order.</li>
+</ul>
+</section>
+
+<section id="result" class="card" tabindex="-1" hidden aria-labelledby="rh">
+<h2 id="rh">Score summary</h2>
+<p style="margin:0"><strong>Quiz 2: Condensing, Simplifying, and Combining</strong></p>
+<p class="score" id="scoreline"></p>
+<p id="who" style="margin:.2rem 0"></p>
+<table><caption>Score by skill</caption><thead><tr><th scope="col">Skill</th><th scope="col" class="num">Correct</th></tr></thead><tbody id="bytag"></tbody></table>
+<p class="small">Screenshot this box for Canvas. Then scroll down to read the explanation for each question.</p>
+</section>
+
+<form id="quiz" novalidate>
+<div class="card">
+<label class="name" for="nm">Your name or initials (optional, so your screenshot is labeled)</label>
+<input type="text" id="nm" autocomplete="off">
+</div>
+<div id="qs"></div>
+<p id="msg" role="alert"></p>
+<div class="actions">
+<button type="submit" id="submit">Submit my answers</button>
+<button type="button" class="alt" id="again" hidden>Start over with a new answer order</button>
+</div>
+</form>
+<p class="small">Colors: Juan Gris: slate blues and grey-greens. Draft v0.1.</p>
+<noscript><p><strong>This quiz needs JavaScript. Please turn it on in your browser and reload the page.</strong></p></noscript>
+</main>
+<script>
+const QUIZ = {"title": "Quiz 2: Condensing, Simplifying, and Combining", "questions": [{"tag": "Wordy phrases", "stem": "Which is the most concise replacement for “due to the fact that”?", "options": [{"t": "because", "w": "One word carries the same meaning as five.", "c": true}, {"t": "on account of the fact that", "w": "This is longer than the original phrase.", "c": false}, {"t": "in light of the fact that", "w": "This is longer than the original phrase.", "c": false}, {"t": "owing to the fact that", "w": "This is the same length as the original and just as wordy.", "c": false}]}, {"tag": "Redundancy", "stem": "Which sentence has no redundant words?", "options": [{"t": "The committee will meet at 3 p.m. to plan the conference.", "w": "Every word adds information.", "c": true}, {"t": "The committee will meet together at 3 p.m. in the afternoon to plan ahead for the conference.", "w": "“Meet together,” “p.m. in the afternoon,” and “plan ahead” each say one thing twice.", "c": false}, {"t": "The committee will meet at 3 p.m. in the afternoon to plan the conference.", "w": "“p.m.” already means “in the afternoon.”", "c": false}, {"t": "The committee will meet together at 3 p.m. to plan the conference.", "w": "“Meet” already means “together.”", "c": false}]}, {"tag": "Strong verbs", "stem": "Original: “The team conducted an analysis of the data.” Which revision turns the noun “analysis” back into a verb?", "options": [{"t": "The team analyzed the data.", "w": "One word, “analyzed,” replaces the four words “conducted an analysis of.”", "c": true}, {"t": "The team performed an analysis of the data.", "w": "“Analysis” is still a noun. Only the helper verb changed.", "c": false}, {"t": "An analysis of the data was conducted by the team.", "w": "“Analysis” is still a noun, and the sentence is now passive and longer.", "c": false}, {"t": "The team did a data analysis process.", "w": "“Analysis” is still a noun, and “process” adds an empty word.", "c": false}]}, {"tag": "Strong verbs", "stem": "Original: “The survey was completed by 40 teachers.” Which revision is in the active voice?", "options": [{"t": "Forty teachers completed the survey.", "w": "The people doing the action (teachers) are the subject of the verb.", "c": true}, {"t": "The survey was completed by forty teachers in total.", "w": "This is still passive (“was completed by”) and has an extra phrase.", "c": false}, {"t": "Completion of the survey was achieved by 40 teachers.", "w": "This is still passive (“was achieved by”) and adds a noun form.", "c": false}, {"t": "The survey had been completed by 40 teachers.", "w": "This is still passive. Only the tense changed.", "c": false}]}, {"tag": "Wordy phrases", "stem": "Original: “There are many students who struggle with citation.” Which revision removes the empty opener?", "options": [{"t": "Many students struggle with citation.", "w": "“There are” and “who” are gone, and the real subject comes first.", "c": true}, {"t": "It is the case that many students struggle with citation.", "w": "“It is the case that” is another empty opener.", "c": false}, {"t": "There exist many students who struggle with citation.", "w": "“There exist” is the same empty opener in different words.", "c": false}, {"t": "What many students do is struggle with citation.", "w": "“What … do is” adds a new empty frame.", "c": false}]}, {"tag": "Wordy phrases", "stem": "Original: “It may possibly seem that the results could perhaps suggest a trend.” Which revision removes the stacked hedges and keeps one cautious verb?", "options": [{"t": "The results suggest a trend.", "w": "“Suggest” is the one hedge left. The other five hedging words are gone.", "c": true}, {"t": "It might possibly be that the results could suggest a trend.", "w": "“Might,” “possibly,” “could,” and “suggest” are still stacked.", "c": false}, {"t": "The results may perhaps possibly suggest a trend.", "w": "“May,” “perhaps,” “possibly,” and “suggest” are still stacked.", "c": false}, {"t": "It seems that it could be that the results suggest a trend.", "w": "“Seems,” “could be,” and “suggest” are still stacked.", "c": false}]}, {"tag": "Plain words", "stem": "In “Teachers utilize rubrics,” which is the plain-language replacement for “utilize”?", "options": [{"t": "use", "w": "“Use” means the same thing and is the everyday word.", "c": true}, {"t": "operationalize", "w": "This is longer, more technical, and has a different meaning.", "c": false}, {"t": "leverage", "w": "This is business jargon, not a plainer word.", "c": false}, {"t": "make utilization of", "w": "This turns one word into three.", "c": false}]}, {"tag": "Wordy phrases", "stem": "Original: “It is important to note that it should be pointed out that captions improve recall.” Which revision cuts all of the throat-clearing?", "options": [{"t": "Captions improve recall.", "w": "Only the claim is left.", "c": true}, {"t": "It should be noted that captions improve recall.", "w": "“It should be noted that” is still throat-clearing.", "c": false}, {"t": "It is worth pointing out that captions improve recall.", "w": "“It is worth pointing out that” is still throat-clearing.", "c": false}, {"t": "Importantly, it must be said that captions improve recall.", "w": "“Importantly, it must be said that” is still throat-clearing.", "c": false}]}, {"tag": "Keeping the meaning", "stem": "Original: “In the event that a student is absent, the student should make contact with the instructor prior to the next class.” Which revision is concise AND keeps all of the information?", "options": [{"t": "If a student is absent, they should contact the instructor before the next class.", "w": "It keeps who, what, and the deadline, in 14 words where the original has 21.", "c": true}, {"t": "Absent students should contact the instructor.", "w": "This drops the deadline (“before the next class”).", "c": false}, {"t": "If absent, contact someone.", "w": "This drops who to contact and the deadline.", "c": false}, {"t": "In the event of an absence on the part of a student, contact should be made with the instructor prior to the next class.", "w": "This is longer than the original.", "c": false}]}, {"tag": "Combining sentences", "stem": "Combine: “The video had no captions. Several students missed key points.” Which version correctly shows cause and effect?", "options": [{"t": "Because the video had no captions, several students missed key points.", "w": "“Because” marks the first idea as the cause of the second.", "c": true}, {"t": "The video had no captions, several students missed key points.", "w": "This is a comma splice, and it does not state the relationship.", "c": false}, {"t": "Although the video had no captions, several students missed key points.", "w": "“Although” signals contrast, which is the wrong relationship.", "c": false}, {"t": "The video had no captions, or several students missed key points.", "w": "“Or” signals a choice between two things, which is the wrong relationship.", "c": false}]}, {"tag": "Combining sentences", "stem": "Combine: “The app is free. Few teachers use it.” Which version correctly shows contrast?", "options": [{"t": "Although the app is free, few teachers use it.", "w": "“Although” marks the second idea as surprising given the first.", "c": true}, {"t": "Because the app is free, few teachers use it.", "w": "“Because” says that being free causes low use, which is the wrong relationship.", "c": false}, {"t": "The app is free. And few teachers use it.", "w": "The sentences are still separate, and “and” does not show contrast.", "c": false}, {"t": "The app is free, so few teachers use it.", "w": "“So” says that being free causes low use, which is the wrong relationship.", "c": false}]}, {"tag": "Sentence structure", "stem": "Which sentence uses parallel structure?", "options": [{"t": "The course teaches students to summarize, to synthesize, and to cite.", "w": "All three items have the same form: “to” plus a verb.", "c": true}, {"t": "The course teaches students to summarize, synthesizing, and citation.", "w": "The three items have three different forms.", "c": false}, {"t": "The course teaches students summarizing, to synthesize, and how they cite.", "w": "The three items have three different forms.", "c": false}, {"t": "The course teaches students to summarize, to synthesize, and citations are covered.", "w": "The third item switches to a full clause.", "c": false}]}, {"tag": "Sentence structure", "stem": "Run-on: “The study surveyed 200 teachers it found that most wanted more training.” Which revision correctly splits it into two complete sentences?", "options": [{"t": "The study surveyed 200 teachers. It found that most wanted more training.", "w": "Each sentence has its own subject and verb.", "c": true}, {"t": "The study surveyed 200 teachers, it found that most wanted more training.", "w": "A comma alone cannot join two complete sentences. This is a comma splice.", "c": false}, {"t": "The study surveyed 200 teachers it found. That most wanted more training.", "w": "The split is in the wrong place, and the second part is a fragment.", "c": false}, {"t": "The study surveyed. 200 teachers it found that most wanted more training.", "w": "The split is in the wrong place, and neither part makes sense alone.", "c": false}]}, {"tag": "Keeping the meaning", "stem": "Original: “Captions must be accurate, synchronized, complete, and properly placed.” Which revision uses plainer words without dropping any of the four requirements?", "options": [{"t": "Captions must be correct, on time, complete, and well placed.", "w": "All four requirements are still there, in plainer words.", "c": true}, {"t": "Captions must be good.", "w": "This drops all four specific requirements.", "c": false}, {"t": "Captions must be accurate and complete.", "w": "This drops two requirements: timing and placement.", "c": false}, {"t": "Captions should be on the screen.", "w": "This drops all four requirements and weakens “must” to “should.”", "c": false}]}, {"tag": "Combining sentences", "stem": "Combine: “Dr. Rivera wrote the report. Dr. Rivera directs the lab.” Which version makes one correct sentence without repeating the name? (Dr. Rivera is invented for this quiz.)", "options": [{"t": "Dr. Rivera, who directs the lab, wrote the report.", "w": "The “who” clause folds the second sentence into the first.", "c": true}, {"t": "Dr. Rivera wrote the report, Dr. Rivera directs the lab.", "w": "This is a comma splice, and the name is repeated.", "c": false}, {"t": "Dr. Rivera wrote the report and Dr. Rivera directs the lab.", "w": "The name is still repeated.", "c": false}, {"t": "Dr. Rivera directs. The lab wrote the report.", "w": "This changes the meaning: now the lab wrote the report.", "c": false}]}]};
+const L = "ABCD";
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+// Balanced answer key: each of the four positions holds the correct answer about equally often,
+// and the same position never comes up more than twice in a row.
+function positions(n){
+  for(let tries=0;tries<200;tries++){
+    const p=[];for(let i=0;i<n;i++)p.push(i%4);
+    const off=Math.floor(Math.random()*4);for(let i=0;i<n;i++)p[i]=(p[i]+off)%4;
+    shuffle(p);
+    let ok=true;for(let i=2;i<n;i++)if(p[i]===p[i-1]&&p[i]===p[i-2]){ok=false;break}
+    if(ok)return p;
+  }
+  return shuffle([...Array(n).keys()].map(i=>i%4));
+}
+let order=[];
+function render(){
+  const pos=positions(QUIZ.questions.length), box=document.getElementById("qs");
+  box.innerHTML="";order=[];
+  QUIZ.questions.forEach((q,qi)=>{
+    const wrong=shuffle(q.options.filter(o=>!o.c)), right=q.options.find(o=>o.c), opts=[];
+    for(let k=0;k<4;k++)opts.push(k===pos[qi]?right:wrong.pop());
+    order.push(opts);
+    const fs=document.createElement("fieldset");fs.id="q"+qi;
+    let h=`<legend>Question ${qi+1} of ${QUIZ.questions.length}</legend><p class="tag">Skill: ${q.tag}</p><p class="stem" id="s${qi}">${q.stem}</p><div role="radiogroup" aria-labelledby="s${qi}">`;
+    opts.forEach((o,k)=>{h+=`<label class="opt" id="o${qi}_${k}"><input type="radio" name="q${qi}" value="${k}"><span class="ltr">${L[k]}.</span><span class="txt">${o.t}<span class="why" hidden></span></span></label>`});
+    h+=`</div><p class="verdict" hidden></p>`;
+    fs.innerHTML=h;box.appendChild(fs);
+  });
+}
+function grade(e){
+  e.preventDefault();
+  const msg=document.getElementById("msg"), n=QUIZ.questions.length, picks=[], missing=[];
+  for(let i=0;i<n;i++){const c=document.querySelector(`input[name=q${i}]:checked`);picks.push(c?+c.value:-1);if(!c)missing.push(i+1)}
+  if(missing.length){msg.textContent="Please answer every question before you submit. Still unanswered: "+missing.join(", ")+".";document.querySelector(`input[name=q${missing[0]-1}]`).focus();return}
+  msg.textContent="";
+  let score=0;const tags={};
+  QUIZ.questions.forEach((q,i)=>{
+    const opts=order[i], good=opts[picks[i]].c;if(good)score++;
+    tags[q.tag]=tags[q.tag]||[0,0];tags[q.tag][1]++;if(good)tags[q.tag][0]++;
+    opts.forEach((o,k)=>{
+      const el=document.getElementById(`o${i}_${k}`), why=el.querySelector(".why");
+      el.querySelector("input").disabled=true;
+      if(o.c){el.classList.add("right");why.innerHTML=`<b class="ok">✓ Correct answer.</b> ${o.w}`;why.hidden=false}
+      else if(k===picks[i]){el.classList.add("wrong");why.innerHTML=`<b class="no">✗ Your answer. Not correct.</b> ${o.w}`;why.hidden=false}
+      else{why.innerHTML=`<b>Not correct.</b> ${o.w}`;why.hidden=false}
+    });
+    const v=document.querySelector(`#q${i} .verdict`);v.hidden=false;v.className="verdict "+(good?"ok":"no");
+    v.textContent=good?`✓ You answered this correctly (${L[picks[i]]}).`:`✗ You chose ${L[picks[i]]}. The correct answer is ${L[opts.findIndex(o=>o.c)]}.`;
+  });
+  document.getElementById("scoreline").textContent=`${score} out of ${n} (${Math.round(score/n*100)}%)`;
+  const nm=document.getElementById("nm").value.trim(), d=new Date();
+  document.getElementById("who").textContent=(nm?nm+" · ":"")+"Completed "+d.toLocaleDateString(undefined,{year:"numeric",month:"long",day:"numeric"})+" at "+d.toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"});
+  document.getElementById("bytag").innerHTML=Object.entries(tags).map(([t,[a,b]])=>`<tr><th scope="row">${t}</th><td class="num">${a} of ${b}</td></tr>`).join("");
+  document.getElementById("nm").disabled=true;
+  document.getElementById("submit").hidden=true;document.getElementById("again").hidden=false;
+  const r=document.getElementById("result");r.hidden=false;r.scrollIntoView();r.focus();
+}
+function reset(){
+  document.getElementById("result").hidden=true;document.getElementById("submit").hidden=false;document.getElementById("again").hidden=true;
+  document.getElementById("nm").disabled=false;render();window.scrollTo(0,0);document.querySelector("h1").scrollIntoView();
+}
+document.getElementById("quiz").addEventListener("submit",grade);
+document.getElementById("again").addEventListener("click",reset);
+render();
+</script>
+</body>
+</html>

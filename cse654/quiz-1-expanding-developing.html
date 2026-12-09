@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSE 654 Quiz 1: Expanding and Developing</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+:root{--bg:#F1E9D8;--surface:#FFFDF7;--ink:#2A2018;--accent:#6B3F12;--accent2:#4A4F3A;--ok:#0B5D2A;--bad:#8A1C1C}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:0 1rem 4rem}
+h1,h2,h3{line-height:1.25}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.band{position:relative;height:7.5rem;background:var(--ink);overflow:hidden}
+.band span{position:absolute;display:block}
+.band .a{left:-2%;top:-20%;width:34%;height:150%;background:#B8893B;clip-path:polygon(0 0,100% 12%,70% 100%,8% 86%)}
+.band .b{left:24%;top:-10%;width:30%;height:140%;background:#6B3F12;clip-path:polygon(18% 0,100% 30%,60% 100%,0 70%)}
+.band .c{left:48%;top:0;width:30%;height:120%;background:#8C8A7A;clip-path:polygon(0 20%,80% 0,100% 80%,30% 100%)}
+.band .d{left:72%;top:-15%;width:32%;height:150%;background:#3B332A;clip-path:polygon(25% 0,100% 0,100% 100%,0 85%)}
+.band .e{left:38%;top:18%;width:16%;height:64%;background:var(--bg);clip-path:polygon(50% 0,100% 60%,40% 100%,0 35%)}
+header.top{padding:1.5rem 0 .5rem}
+.kicker{font-weight:700;color:var(--accent);margin:0}
+h1{font-size:2rem;margin:.25rem 0 .75rem}
+.card{background:var(--surface);border:2px solid var(--ink);border-radius:.5rem;padding:1.1rem 1.25rem;margin:1.25rem 0}
+.card.plain{border-left:.6rem solid var(--accent2)}
+label.name{display:block;font-weight:700;margin-bottom:.3rem}
+input[type=text]{font:inherit;color:var(--ink);background:var(--surface);border:2px solid var(--ink);border-radius:.35rem;padding:.5rem .6rem;width:100%;max-width:24rem}
+fieldset{border:2px solid var(--ink);border-radius:.5rem;background:var(--surface);margin:1.5rem 0;padding:1rem 1.25rem 1.1rem;min-width:0}
+legend{font-weight:700;padding:0 .4rem;font-size:1.125rem}
+.tag{display:inline-block;font-size:1rem;font-weight:700;color:var(--accent2);margin:0 0 .25rem}
+.stem{margin:.1rem 0 .8rem;font-weight:600}
+.opt{display:flex;gap:.7rem;align-items:flex-start;padding:.65rem .7rem;border:2px solid transparent;border-radius:.4rem;margin:.3rem 0;cursor:pointer}
+.opt:hover{border-color:var(--accent)}
+.opt input{flex:none;width:1.35rem;height:1.35rem;margin:.2rem 0 0;accent-color:var(--accent)}
+.opt .txt{flex:1;min-width:0;overflow-wrap:anywhere}
+.opt .ltr{font-weight:700;flex:none}
+.opt.right{border-color:var(--ok);border-style:solid}
+.opt.wrong{border-color:var(--bad);border-style:dashed}
+.why{display:block;margin-top:.35rem;font-size:1.0625rem}
+.why b.ok{color:var(--ok)} .why b.no{color:var(--bad)}
+.verdict{font-weight:700;margin:.6rem 0 0}
+.verdict.ok{color:var(--ok)} .verdict.no{color:var(--bad)}
+button{font:inherit;font-weight:700;color:#fff;background:var(--accent);border:2px solid var(--accent);border-radius:.4rem;padding:.75rem 1.4rem;cursor:pointer;min-height:2.75rem}
+button.alt{background:var(--surface);color:var(--accent)}
+button:hover{filter:brightness(1.15)}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0}
+#msg{font-weight:700;color:var(--bad)}
+#result{border-width:4px}
+#result h2{margin:.1rem 0 .4rem;font-size:1.5rem}
+.score{font-size:2.6rem;font-weight:800;line-height:1.1;margin:.2rem 0;color:var(--accent)}
+table{border-collapse:collapse;width:100%;margin:.8rem 0 .3rem}
+caption{text-align:left;font-weight:700;padding-bottom:.3rem}
+th,td{text-align:left;padding:.4rem .6rem;border-bottom:1px solid var(--ink)}
+td.num,th.num{text-align:right;white-space:nowrap}
+.small{font-size:1rem}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="band" aria-hidden="true"><span class="a"></span><span class="b"></span><span class="c"></span><span class="d"></span><span class="e"></span></div>
+<main>
+<header class="top">
+<p class="kicker">CSE 654 · Winter 2027 · Week 1 self-check</p>
+<h1>Quiz 1: Expanding and Developing</h1>
+<p>Developing a paragraph means adding new, useful information: examples, evidence, definitions, reasons, and analysis. It does not mean adding more words.</p>
+</header>
+
+<section class="card plain" aria-labelledby="how">
+<h2 id="how" style="margin-top:0;font-size:1.3rem">How this quiz works</h2>
+<ul>
+<li>There are 15 questions. Each has four choices and one correct answer.</li>
+<li>There is no time limit. Answer every question, then select <strong>Submit my answers</strong>.</li>
+<li>Your score appears at the top of the page. Take a screenshot of the score summary and submit it to the private Canvas assignment.</li>
+<li>The score is only a snapshot of what you know now. It does not change your course grade.</li>
+<li>Nothing you enter is saved or sent anywhere. If you reload the page, the quiz starts over with the answers in a new order.</li>
+</ul>
+</section>
+
+<section id="result" class="card" tabindex="-1" hidden aria-labelledby="rh">
+<h2 id="rh">Score summary</h2>
+<p style="margin:0"><strong>Quiz 1: Expanding and Developing</strong></p>
+<p class="score" id="scoreline"></p>
+<p id="who" style="margin:.2rem 0"></p>
+<table><caption>Score by skill</caption><thead><tr><th scope="col">Skill</th><th scope="col" class="num">Correct</th></tr></thead><tbody id="bytag"></tbody></table>
+<p class="small">Screenshot this box for Canvas. Then scroll down to read the explanation for each question.</p>
+</section>
+
+<form id="quiz" novalidate>
+<div class="card">
+<label class="name" for="nm">Your name or initials (optional, so your screenshot is labeled)</label>
+<input type="text" id="nm" autocomplete="off">
+</div>
+<div id="qs"></div>
+<p id="msg" role="alert"></p>
+<div class="actions">
+<button type="submit" id="submit">Submit my answers</button>
+<button type="button" class="alt" id="again" hidden>Start over with a new answer order</button>
+</div>
+</form>
+<p class="small">Colors: Analytic Cubism: ochres, umbers, and greys. Draft v0.1.</p>
+<noscript><p><strong>This quiz needs JavaScript. Please turn it on in your browser and reload the page.</strong></p></noscript>
+</main>
+<script>
+const QUIZ = {"title": "Quiz 1: Expanding and Developing", "questions": [{"tag": "Examples", "stem": "A writer claims: “Captions help more than deaf viewers.” Which follow-up sentence develops the claim with a specific example?", "options": [{"t": "For example, a commuter on a noisy train can follow a lecture video by reading its captions.", "w": "It gives one concrete case of a hearing viewer who benefits, which is exactly what the claim needs.", "c": true}, {"t": "Captions really do help a very wide range of viewers.", "w": "This restates the claim in different words. It adds no example.", "c": false}, {"t": "This is an extremely important point to keep in mind.", "w": "This only adds emphasis. It gives the reader no new information.", "c": false}, {"t": "Subtitles for foreign films appeared in the early days of cinema.", "w": "This is a fact about a different topic. It does not show who captions help.", "c": false}]}, {"tag": "Development vs. padding", "stem": "Which revision of “Feedback matters to students.” adds new information instead of padding?", "options": [{"t": "Feedback matters to students because it shows them which skill to practice next.", "w": "The “because” clause adds a reason. The reader now knows why feedback matters.", "c": true}, {"t": "Feedback truly, deeply matters to each and every student.", "w": "The added words are intensifiers. The sentence is longer but says nothing new.", "c": false}, {"t": "It is a fact that feedback is something that matters to students.", "w": "The added words are an empty frame around the same idea.", "c": false}, {"t": "Feedback matters to students, and it is important to them.", "w": "The second half repeats the first half.", "c": false}]}, {"tag": "Definitions", "stem": "A paragraph for general readers uses the term “non-speech information” without explaining it. Which added sentence defines the term?", "options": [{"t": "Non-speech information is caption text for sounds other than dialogue, such as [door slams] or [tense music].", "w": "It says what the term means and gives two examples of it.", "c": true}, {"t": "Non-speech information has been discussed by many scholars.", "w": "This says the term is studied. It does not say what the term means.", "c": false}, {"t": "Non-speech information is very important in captioning.", "w": "This says the term matters. It does not say what the term means.", "c": false}, {"t": "Readers may already know about non-speech information.", "w": "This comments on the readers. It does not define anything.", "c": false}]}, {"tag": "Evidence", "stem": "Which sentence supports the claim “Online students often feel isolated” with evidence? (The study is invented for this quiz.)", "options": [{"t": "In one survey of 400 online students, 62% reported feeling disconnected from classmates (Rivera, 2021).", "w": "It gives data from a cited source, which is evidence.", "c": true}, {"t": "Everyone knows that online students feel isolated.", "w": "“Everyone knows” is an appeal to common belief, not evidence.", "c": false}, {"t": "Isolation is the feeling of being alone.", "w": "This is a definition. It does not show that online students feel isolated.", "c": false}, {"t": "Online students often feel very isolated indeed.", "w": "This repeats the claim with added emphasis.", "c": false}]}, {"tag": "Analysis", "stem": "A writer has just given this evidence: “Sixty-two percent of online students reported feeling disconnected (Rivera, 2021).” Which next sentence analyzes the evidence by explaining why it matters?", "options": [{"t": "This finding matters because students who feel disconnected are more likely to stop participating, so instructors need to build in contact early.", "w": "It explains the consequence of the finding and what follows from it. That is analysis.", "c": true}, {"t": "In other words, 62% said they felt disconnected.", "w": "This repeats the evidence. It does not explain it.", "c": false}, {"t": "Rivera published this study in 2021.", "w": "This repeats a detail of the source. It does not explain the finding.", "c": false}, {"t": "Another topic worth discussing is the cost of tuition.", "w": "This changes the subject and leaves the evidence unexplained.", "c": false}]}, {"tag": "Transitions", "stem": "Which transition best shows the relationship between these two sentences? “Captions improve comprehension. ______ many instructors do not caption their videos.”", "options": [{"t": "However,", "w": "The second sentence contrasts with the first, and “however” signals contrast.", "c": true}, {"t": "For example,", "w": "The second sentence is not an example of the first.", "c": false}, {"t": "Therefore,", "w": "The second sentence is not a result of the first.", "c": false}, {"t": "Similarly,", "w": "The two sentences are in contrast, not alike.", "c": false}]}, {"tag": "Transitions", "stem": "Which transition best fills the blank? “The video had no captions. ______ several students could not follow the lecture.”", "options": [{"t": "As a result,", "w": "The second sentence is an effect of the first, and “as a result” signals cause and effect.", "c": true}, {"t": "In contrast,", "w": "The sentences are cause and effect, not opposites.", "c": false}, {"t": "For instance,", "w": "The second sentence is a result, not an example.", "c": false}, {"t": "Likewise,", "w": "“Likewise” signals similarity, and these sentences are cause and effect.", "c": false}]}, {"tag": "Specific detail", "stem": "Which sentence is the most specific? (The district is invented for this quiz.)", "options": [{"t": "The district cut its library budget by 30% in 2024 and closed two of its five school libraries.", "w": "It names who, what, how much, and when.", "c": true}, {"t": "The district made some changes to things recently.", "w": "“Some changes” and “things” name nothing in particular.", "c": false}, {"t": "Various factors affected the libraries in a number of ways.", "w": "“Various factors” and “a number of ways” are vague placeholders.", "c": false}, {"t": "Libraries have been impacted significantly over time.", "w": "It does not say what happened, how much, or when.", "c": false}]}, {"tag": "Development vs. padding", "stem": "Read this paragraph: “Teachers should use rubrics. Rubrics are good. Students like them. Rubrics should be used more.” What does the paragraph most need?", "options": [{"t": "Reasons and evidence that explain why rubrics help.", "w": "Every sentence is a bare claim. Nothing explains or supports any of them.", "c": true}, {"t": "Fewer words.", "w": "The paragraph is already very short. Its problem is missing support.", "c": false}, {"t": "Longer, more formal vocabulary.", "w": "Bigger words would not add any support for the claims.", "c": false}, {"t": "A block quotation.", "w": "A long quotation is a format, not a substitute for reasons and evidence.", "c": false}]}, {"tag": "Counterarguments", "stem": "A writer argues: “Schools should caption all videos.” Which sentence develops the argument by answering a counterargument?", "options": [{"t": "Some argue that captioning costs too much; however, automatic captions corrected by staff cost far less than fully manual captioning.", "w": "It states an objection (cost) and then responds to it.", "c": true}, {"t": "Schools should definitely caption all videos.", "w": "This repeats the claim with more emphasis.", "c": false}, {"t": "Captioning means adding text to a video.", "w": "This is a definition. No objection is raised or answered.", "c": false}, {"t": "In conclusion, captions are good.", "w": "This is a summary statement. No objection is raised or answered.", "c": false}]}, {"tag": "Staying on topic", "stem": "A paragraph begins: “Peer review improves student writing.” Which sentence does NOT belong in that paragraph?", "options": [{"t": "The campus writing center is on the second floor of the library.", "w": "It is about a building’s location, not about peer review improving writing.", "c": true}, {"t": "Reviewers often notice gaps in an argument that the writer has missed.", "w": "This belongs. It is a reason peer review improves writing.", "c": false}, {"t": "Reading a classmate’s draft also shows students new ways to organize their own.", "w": "This belongs. It is a second way peer review improves writing.", "c": false}, {"t": "After peer review, writers can revise unclear sentences before the instructor reads them.", "w": "This belongs. It describes an improvement that results from peer review.", "c": false}]}, {"tag": "Reasons", "stem": "Which revision expands “The new policy failed.” by explaining why?", "options": [{"t": "The new policy failed because teachers received no training before it began.", "w": "The “because” clause gives a cause for the failure.", "c": true}, {"t": "The new policy failed completely and totally.", "w": "The added words are intensifiers. No cause is given.", "c": false}, {"t": "The new policy, which was new, failed.", "w": "The added clause repeats “new.” No cause is given.", "c": false}, {"t": "The new policy failed, as policies sometimes do.", "w": "This is a general remark. It gives no cause for this failure.", "c": false}]}, {"tag": "Comparison", "stem": "Idea: “Asynchronous discussion gives students more time to think.” Which sentence develops the idea through comparison?", "options": [{"t": "Unlike a live seminar, where students must answer within seconds, a discussion forum lets them draft a reply over several days.", "w": "It sets two things side by side (live seminar and forum) to show the difference in thinking time.", "c": true}, {"t": "Asynchronous means not happening at the same time.", "w": "This is a definition, not a comparison.", "c": false}, {"t": "Students really do get more time to think.", "w": "This restates the idea.", "c": false}, {"t": "Many courses use discussion forums.", "w": "This is a general fact. Nothing is compared.", "c": false}]}, {"tag": "Working with quotations", "stem": "Which option fully develops a quotation by introducing it, quoting it, and then explaining it? (The source is invented for this quiz.)", "options": [{"t": "Rivera (2021) argued that captions are “a form of interpretation” (p. 14); in other words, captioners decide which sounds matter.", "w": "It names the source, gives the quotation, and then explains what the quotation means.", "c": true}, {"t": "“A form of interpretation” (Rivera, 2021, p. 14).", "w": "The quotation stands alone. It is not introduced or explained.", "c": false}, {"t": "Rivera (2021) wrote about captions.", "w": "It names the source but gives no quotation and no explanation.", "c": false}, {"t": "Captions are “a form of interpretation.”", "w": "It has no source and no explanation.", "c": false}]}, {"tag": "Analysis", "stem": "A paragraph has shown that captions improve comprehension for all students. Which sentence best ends the paragraph by stating why that matters?", "options": [{"t": "Captioning is therefore not only an accommodation but a teaching practice that benefits the whole class.", "w": "It draws a conclusion from the paragraph’s evidence and states its significance.", "c": true}, {"t": "Captions are text on a screen.", "w": "This is a basic definition. It does not say why the findings matter.", "c": false}, {"t": "The next paragraph is about something else.", "w": "This announces a change of topic. It does not say why the findings matter.", "c": false}, {"t": "For example, one student read captions on a bus.", "w": "This adds a new example at the end. It does not state the significance.", "c": false}]}]};
+const L = "ABCD";
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+// Balanced answer key: each of the four positions holds the correct answer about equally often,
+// and the same position never comes up more than twice in a row.
+function positions(n){
+  for(let tries=0;tries<200;tries++){
+    const p=[];for(let i=0;i<n;i++)p.push(i%4);
+    const off=Math.floor(Math.random()*4);for(let i=0;i<n;i++)p[i]=(p[i]+off)%4;
+    shuffle(p);
+    let ok=true;for(let i=2;i<n;i++)if(p[i]===p[i-1]&&p[i]===p[i-2]){ok=false;break}
+    if(ok)return p;
+  }
+  return shuffle([...Array(n).keys()].map(i=>i%4));
+}
+let order=[];
+function render(){
+  const pos=positions(QUIZ.questions.length), box=document.getElementById("qs");
+  box.innerHTML="";order=[];
+  QUIZ.questions.forEach((q,qi)=>{
+    const wrong=shuffle(q.options.filter(o=>!o.c)), right=q.options.find(o=>o.c), opts=[];
+    for(let k=0;k<4;k++)opts.push(k===pos[qi]?right:wrong.pop());
+    order.push(opts);
+    const fs=document.createElement("fieldset");fs.id="q"+qi;
+    let h=`<legend>Question ${qi+1} of ${QUIZ.questions.length}</legend><p class="tag">Skill: ${q.tag}</p><p class="stem" id="s${qi}">${q.stem}</p><div role="radiogroup" aria-labelledby="s${qi}">`;
+    opts.forEach((o,k)=>{h+=`<label class="opt" id="o${qi}_${k}"><input type="radio" name="q${qi}" value="${k}"><span class="ltr">${L[k]}.</span><span class="txt">${o.t}<span class="why" hidden></span></span></label>`});
+    h+=`</div><p class="verdict" hidden></p>`;
+    fs.innerHTML=h;box.appendChild(fs);
+  });
+}
+function grade(e){
+  e.preventDefault();
+  const msg=document.getElementById("msg"), n=QUIZ.questions.length, picks=[], missing=[];
+  for(let i=0;i<n;i++){const c=document.querySelector(`input[name=q${i}]:checked`);picks.push(c?+c.value:-1);if(!c)missing.push(i+1)}
+  if(missing.length){msg.textContent="Please answer every question before you submit. Still unanswered: "+missing.join(", ")+".";document.querySelector(`input[name=q${missing[0]-1}]`).focus();return}
+  msg.textContent="";
+  let score=0;const tags={};
+  QUIZ.questions.forEach((q,i)=>{
+    const opts=order[i], good=opts[picks[i]].c;if(good)score++;
+    tags[q.tag]=tags[q.tag]||[0,0];tags[q.tag][1]++;if(good)tags[q.tag][0]++;
+    opts.forEach((o,k)=>{
+      const el=document.getElementById(`o${i}_${k}`), why=el.querySelector(".why");
+      el.querySelector("input").disabled=true;
+      if(o.c){el.classList.add("right");why.innerHTML=`<b class="ok">✓ Correct answer.</b> ${o.w}`;why.hidden=false}
+      else if(k===picks[i]){el.classList.add("wrong");why.innerHTML=`<b class="no">✗ Your answer. Not correct.</b> ${o.w}`;why.hidden=false}
+      else{why.innerHTML=`<b>Not correct.</b> ${o.w}`;why.hidden=false}
+    });
+    const v=document.querySelector(`#q${i} .verdict`);v.hidden=false;v.className="verdict "+(good?"ok":"no");
+    v.textContent=good?`✓ You answered this correctly (${L[picks[i]]}).`:`✗ You chose ${L[picks[i]]}. The correct answer is ${L[opts.findIndex(o=>o.c)]}.`;
+  });
+  document.getElementById("scoreline").textContent=`${score} out of ${n} (${Math.round(score/n*100)}%)`;
+  const nm=document.getElementById("nm").value.trim(), d=new Date();
+  document.getElementById("who").textContent=(nm?nm+" · ":"")+"Completed "+d.toLocaleDateString(undefined,{year:"numeric",month:"long",day:"numeric"})+" at "+d.toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"});
+  document.getElementById("bytag").innerHTML=Object.entries(tags).map(([t,[a,b]])=>`<tr><th scope="row">${t}</th><td class="num">${a} of ${b}</td></tr>`).join("");
+  document.getElementById("nm").disabled=true;
+  document.getElementById("submit").hidden=true;document.getElementById("again").hidden=false;
+  const r=document.getElementById("result");r.hidden=false;r.scrollIntoView();r.focus();
+}
+function reset(){
+  document.getElementById("result").hidden=true;document.getElementById("submit").hidden=false;document.getElementById("again").hidden=true;
+  document.getElementById("nm").disabled=false;render();window.scrollTo(0,0);document.querySelector("h1").scrollIntoView();
+}
+document.getElementById("quiz").addEventListener("submit",grade);
+document.getElementById("again").addEventListener("click",reset);
+render();
+</script>
+</body>
+</html>
