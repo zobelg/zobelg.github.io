@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSE 654 Quiz 3: Advanced Punctuation</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+:root{--bg:#FBF5E2;--surface:#FFFFFF;--ink:#141414;--accent:#A11D17;--accent2:#123C8C;--ok:#0B5D2A;--bad:#8A1C1C}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:0 1rem 4rem}
+h1,h2,h3{line-height:1.25}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.band{position:relative;height:7.5rem;background:var(--ink);overflow:hidden}
+.band span{position:absolute;display:block}
+.band .a{left:-2%;top:-20%;width:34%;height:150%;background:#D8261C;clip-path:polygon(0 0,100% 12%,70% 100%,8% 86%)}
+.band .b{left:24%;top:-10%;width:30%;height:140%;background:#F2B705;clip-path:polygon(18% 0,100% 30%,60% 100%,0 70%)}
+.band .c{left:48%;top:0;width:30%;height:120%;background:#123C8C;clip-path:polygon(0 20%,80% 0,100% 80%,30% 100%)}
+.band .d{left:72%;top:-15%;width:32%;height:150%;background:#141414;clip-path:polygon(25% 0,100% 0,100% 100%,0 85%)}
+.band .e{left:38%;top:18%;width:16%;height:64%;background:var(--bg);clip-path:polygon(50% 0,100% 60%,40% 100%,0 35%)}
+header.top{padding:1.5rem 0 .5rem}
+.kicker{font-weight:700;color:var(--accent);margin:0}
+h1{font-size:2rem;margin:.25rem 0 .75rem}
+.card{background:var(--surface);border:2px solid var(--ink);border-radius:.5rem;padding:1.1rem 1.25rem;margin:1.25rem 0}
+.card.plain{border-left:.6rem solid var(--accent2)}
+label.name{display:block;font-weight:700;margin-bottom:.3rem}
+input[type=text]{font:inherit;color:var(--ink);background:var(--surface);border:2px solid var(--ink);border-radius:.35rem;padding:.5rem .6rem;width:100%;max-width:24rem}
+fieldset{border:2px solid var(--ink);border-radius:.5rem;background:var(--surface);margin:1.5rem 0;padding:1rem 1.25rem 1.1rem;min-width:0}
+legend{font-weight:700;padding:0 .4rem;font-size:1.125rem}
+.tag{display:inline-block;font-size:1rem;font-weight:700;color:var(--accent2);margin:0 0 .25rem}
+.stem{margin:.1rem 0 .8rem;font-weight:600}
+.opt{display:flex;gap:.7rem;align-items:flex-start;padding:.65rem .7rem;border:2px solid transparent;border-radius:.4rem;margin:.3rem 0;cursor:pointer}
+.opt:hover{border-color:var(--accent)}
+.opt input{flex:none;width:1.35rem;height:1.35rem;margin:.2rem 0 0;accent-color:var(--accent)}
+.opt .txt{flex:1;min-width:0;overflow-wrap:anywhere}
+.opt .ltr{font-weight:700;flex:none}
+.opt.right{border-color:var(--ok);border-style:solid}
+.opt.wrong{border-color:var(--bad);border-style:dashed}
+.why{display:block;margin-top:.35rem;font-size:1.0625rem}
+.why b.ok{color:var(--ok)} .why b.no{color:var(--bad)}
+.verdict{font-weight:700;margin:.6rem 0 0}
+.verdict.ok{color:var(--ok)} .verdict.no{color:var(--bad)}
+button{font:inherit;font-weight:700;color:#fff;background:var(--accent);border:2px solid var(--accent);border-radius:.4rem;padding:.75rem 1.4rem;cursor:pointer;min-height:2.75rem}
+button.alt{background:var(--surface);color:var(--accent)}
+button:hover{filter:brightness(1.15)}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0}
+#msg{font-weight:700;color:var(--bad)}
+#result{border-width:4px}
+#result h2{margin:.1rem 0 .4rem;font-size:1.5rem}
+.score{font-size:2.6rem;font-weight:800;line-height:1.1;margin:.2rem 0;color:var(--accent)}
+table{border-collapse:collapse;width:100%;margin:.8rem 0 .3rem}
+caption{text-align:left;font-weight:700;padding-bottom:.3rem}
+th,td{text-align:left;padding:.4rem .6rem;border-bottom:1px solid var(--ink)}
+td.num,th.num{text-align:right;white-space:nowrap}
+.small{font-size:1rem}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="band" aria-hidden="true"><span class="a"></span><span class="b"></span><span class="c"></span><span class="d"></span><span class="e"></span></div>
+<main>
+<header class="top">
+<p class="kicker">CSE 654 · Winter 2027 · Week 1 self-check</p>
+<h1>Quiz 3: Advanced Punctuation</h1>
+<p>This quiz covers semicolons, colons, dashes, hyphens, and a few comma, apostrophe, and quotation mark rules that graduate writers use every week. In each question, only one option is punctuated correctly.</p>
+</header>
+
+<section class="card plain" aria-labelledby="how">
+<h2 id="how" style="margin-top:0;font-size:1.3rem">How this quiz works</h2>
+<ul>
+<li>There are 15 questions. Each has four choices and one correct answer.</li>
+<li>There is no time limit. Answer every question, then select <strong>Submit my answers</strong>.</li>
+<li>Your score appears at the top of the page. Take a screenshot of the score summary and submit it to the private Canvas assignment.</li>
+<li>The score is only a snapshot of what you know now. It does not change your course grade.</li>
+<li>Nothing you enter is saved or sent anywhere. If you reload the page, the quiz starts over with the answers in a new order.</li>
+</ul>
+</section>
+
+<section id="result" class="card" tabindex="-1" hidden aria-labelledby="rh">
+<h2 id="rh">Score summary</h2>
+<p style="margin:0"><strong>Quiz 3: Advanced Punctuation</strong></p>
+<p class="score" id="scoreline"></p>
+<p id="who" style="margin:.2rem 0"></p>
+<table><caption>Score by skill</caption><thead><tr><th scope="col">Skill</th><th scope="col" class="num">Correct</th></tr></thead><tbody id="bytag"></tbody></table>
+<p class="small">Screenshot this box for Canvas. Then scroll down to read the explanation for each question.</p>
+</section>
+
+<form id="quiz" novalidate>
+<div class="card">
+<label class="name" for="nm">Your name or initials (optional, so your screenshot is labeled)</label>
+<input type="text" id="nm" autocomplete="off">
+</div>
+<div id="qs"></div>
+<p id="msg" role="alert"></p>
+<div class="actions">
+<button type="submit" id="submit">Submit my answers</button>
+<button type="button" class="alt" id="again" hidden>Start over with a new answer order</button>
+</div>
+</form>
+<p class="small">Colors: Fernand Léger: red, yellow, blue, and black. Draft v0.1.</p>
+<noscript><p><strong>This quiz needs JavaScript. Please turn it on in your browser and reload the page.</strong></p></noscript>
+</main>
+<script>
+const QUIZ = {"title": "Quiz 3: Advanced Punctuation", "questions": [{"tag": "Semicolons", "stem": "Which sentence uses a semicolon correctly?", "options": [{"t": "The data were clear; the conclusion was not.", "w": "A semicolon joins two complete sentences that are closely related.", "c": true}, {"t": "The data were clear, the conclusion was not.", "w": "A comma alone cannot join two complete sentences. This is a comma splice.", "c": false}, {"t": "The data; were clear the conclusion was not.", "w": "The semicolon splits the subject from its verb.", "c": false}, {"t": "The data were clear; although the conclusion was not.", "w": "“Although the conclusion was not” is not a complete sentence, so a semicolon cannot come before it.", "c": false}]}, {"tag": "Semicolons", "stem": "Which sentence punctuates “however” correctly?", "options": [{"t": "The pilot study was small; however, the results were promising.", "w": "When “however” joins two complete sentences, it takes a semicolon before it and a comma after it.", "c": true}, {"t": "The pilot study was small, however, the results were promising.", "w": "Commas on both sides make a comma splice.", "c": false}, {"t": "The pilot study was small however the results were promising.", "w": "This has no punctuation, so it is a run-on sentence.", "c": false}, {"t": "The pilot study was small; however the results, were promising.", "w": "The comma is in the wrong place. It splits the subject from its verb.", "c": false}]}, {"tag": "Semicolons", "stem": "Which sentence punctuates this list of cities and states correctly?", "options": [{"t": "The team met in Salem, Oregon; Boise, Idaho; and Reno, Nevada.", "w": "When list items contain commas, semicolons separate the items.", "c": true}, {"t": "The team met in Salem, Oregon, Boise, Idaho, and Reno, Nevada.", "w": "With only commas, the reader cannot tell where one item ends.", "c": false}, {"t": "The team met in Salem; Oregon, Boise; Idaho, and Reno; Nevada.", "w": "The semicolons and commas are reversed.", "c": false}, {"t": "The team met in Salem, Oregon: Boise, Idaho: and Reno, Nevada.", "w": "Colons do not separate list items.", "c": false}]}, {"tag": "Colons", "stem": "Which sentence uses a colon correctly to introduce a list?", "options": [{"t": "The course covers three skills: summary, synthesis, and citation.", "w": "The words before the colon form a complete sentence.", "c": true}, {"t": "The course covers: summary, synthesis, and citation.", "w": "“The course covers” is not a complete sentence, so no colon belongs after it.", "c": false}, {"t": "The course covers three skills; summary, synthesis, and citation.", "w": "A semicolon does not introduce a list.", "c": false}, {"t": "The course covers three skills, summary: synthesis: and citation.", "w": "Colons do not separate list items.", "c": false}]}, {"tag": "Colons", "stem": "Which sentence uses a colon correctly to introduce an explanation?", "options": [{"t": "The study had one major flaw: it had no control group.", "w": "A complete sentence comes before the colon, and the explanation follows it.", "c": true}, {"t": "The study had: one major flaw it had no control group.", "w": "The colon splits the verb from its object.", "c": false}, {"t": "The study had one major flaw, it had no control group.", "w": "A comma alone cannot join two complete sentences. This is a comma splice.", "c": false}, {"t": "The study: had one major flaw it had no control group.", "w": "The colon splits the subject from its verb.", "c": false}]}, {"tag": "Dashes and hyphens", "stem": "Which sentence uses em dashes correctly to set off an interruption?", "options": [{"t": "The second draft—the one with tracked changes—is due Friday.", "w": "A pair of em dashes opens and closes the interruption.", "c": true}, {"t": "The second draft—the one with tracked changes, is due Friday.", "w": "The interruption opens with a dash and closes with a comma. The marks must match.", "c": false}, {"t": "The second draft, the one with tracked changes—is due Friday.", "w": "The interruption opens with a comma and closes with a dash. The marks must match.", "c": false}, {"t": "The second—draft the one with tracked changes—is due Friday.", "w": "The first dash is in the wrong place. It splits “second draft.”", "c": false}]}, {"tag": "Dashes and hyphens", "stem": "Which sentence hyphenates the compound modifiers correctly?", "options": [{"t": "She wrote a well-organized, peer-reviewed article.", "w": "Each two-word modifier before the noun is joined by a hyphen.", "c": true}, {"t": "She wrote a well organized, peer reviewed article.", "w": "Both compound modifiers before the noun are missing their hyphens.", "c": false}, {"t": "She wrote a well-organized, peer reviewed-article.", "w": "The second hyphen joins the wrong words.", "c": false}, {"t": "She wrote a well organized-peer reviewed article.", "w": "The hyphen joins words from two different modifiers.", "c": false}]}, {"tag": "Dashes and hyphens", "stem": "Which phrase is correct?", "options": [{"t": "a highly regarded journal", "w": "An adverb ending in -ly is never hyphenated to the word it modifies.", "c": true}, {"t": "a highly-regarded journal", "w": "No hyphen follows an -ly adverb.", "c": false}, {"t": "a highly regarded-journal", "w": "The hyphen joins the modifier to the noun, which is wrong.", "c": false}, {"t": "a high-ly regarded journal", "w": "A hyphen does not belong inside the word “highly.”", "c": false}]}, {"tag": "Dashes and hyphens", "stem": "In APA Style, which mark belongs in a range of page numbers?", "options": [{"t": "An en dash: 45–52", "w": "APA Style uses an en dash, with no spaces, for number ranges.", "c": true}, {"t": "A hyphen: 45-52", "w": "A hyphen joins words (peer-reviewed). It is shorter than an en dash.", "c": false}, {"t": "An em dash: 45—52", "w": "An em dash sets off an interruption in a sentence. It is longer than an en dash.", "c": false}, {"t": "A slash: 45/52", "w": "A slash does not mark a range.", "c": false}]}, {"tag": "Commas", "stem": "Which sentence is punctuated correctly?", "options": [{"t": "The survey closed on Friday, and the team began coding responses.", "w": "A comma plus “and” correctly joins two complete sentences.", "c": true}, {"t": "The survey closed on Friday, the team began coding responses.", "w": "A comma alone cannot join two complete sentences. This is a comma splice.", "c": false}, {"t": "The survey closed on Friday and, the team began coding responses.", "w": "The comma belongs before “and,” not after it.", "c": false}, {"t": "The survey closed, on Friday the team began coding responses.", "w": "This is still a comma splice, and the comma is in the wrong place.", "c": false}]}, {"tag": "Commas", "stem": "Which sentence correctly punctuates the extra (nonessential) clause?", "options": [{"t": "The final report, which runs 40 pages, is due in May.", "w": "Commas on both sides set off the extra information.", "c": true}, {"t": "The final report which runs 40 pages, is due in May.", "w": "The opening comma is missing.", "c": false}, {"t": "The final report, which runs 40 pages is due in May.", "w": "The closing comma is missing.", "c": false}, {"t": "The final, report which runs 40 pages, is due in May.", "w": "The first comma is in the wrong place. It splits “final report.”", "c": false}]}, {"tag": "Apostrophes", "stem": "Which sentence uses “its” and “it’s” correctly?", "options": [{"t": "The committee revised its policy because it’s out of date.", "w": "“Its” shows possession. “It’s” means “it is.”", "c": true}, {"t": "The committee revised it’s policy because its out of date.", "w": "The two forms are reversed.", "c": false}, {"t": "The committee revised its’ policy because it’s out of date.", "w": "“Its’” is not a word.", "c": false}, {"t": "The committee revised its policy because its’ out of date.", "w": "“Its’” is not a word, and “it is” needs “it’s.”", "c": false}]}, {"tag": "Apostrophes", "stem": "Several students each wrote an essay. Which phrase is correct?", "options": [{"t": "the students’ essays", "w": "For a plural noun ending in s, the apostrophe goes after the s.", "c": true}, {"t": "the student’s essays", "w": "This means the essays of one student.", "c": false}, {"t": "the students essays", "w": "The apostrophe is missing, so no possession is shown.", "c": false}, {"t": "the students’s essays", "w": "A plural noun ending in s takes only an apostrophe, not another s.", "c": false}]}, {"tag": "Quotation marks and parentheses", "stem": "In American English and APA Style, which sentence places the period correctly?", "options": [{"t": "She called the result “surprising.”", "w": "Periods go inside the closing quotation mark.", "c": true}, {"t": "She called the result “surprising”.", "w": "The period is outside the quotation mark, which is the British convention.", "c": false}, {"t": "She called the result “surprising.”.", "w": "There are two periods. Only one is needed.", "c": false}, {"t": "She called the result “surprising”", "w": "The sentence has no period.", "c": false}]}, {"tag": "Quotation marks and parentheses", "stem": "Which sentence places the period correctly with parentheses?", "options": [{"t": "The sample was small (only 12 teachers).", "w": "The parentheses are part of the sentence, so the period goes after the closing parenthesis.", "c": true}, {"t": "The sample was small (only 12 teachers.)", "w": "The period is trapped inside the parentheses, so the full sentence has no end mark.", "c": false}, {"t": "The sample was small. (only 12 teachers)", "w": "The parenthetical is cut off from its sentence and has no end mark.", "c": false}, {"t": "The sample was small (only 12 teachers.).", "w": "There are two periods. Only the one after the parenthesis is needed.", "c": false}]}]};
+const L = "ABCD";
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+// Balanced answer key: each of the four positions holds the correct answer about equally often,
+// and the same position never comes up more than twice in a row.
+function positions(n){
+  for(let tries=0;tries<200;tries++){
+    const p=[];for(let i=0;i<n;i++)p.push(i%4);
+    const off=Math.floor(Math.random()*4);for(let i=0;i<n;i++)p[i]=(p[i]+off)%4;
+    shuffle(p);
+    let ok=true;for(let i=2;i<n;i++)if(p[i]===p[i-1]&&p[i]===p[i-2]){ok=false;break}
+    if(ok)return p;
+  }
+  return shuffle([...Array(n).keys()].map(i=>i%4));
+}
+let order=[];
+function render(){
+  const pos=positions(QUIZ.questions.length), box=document.getElementById("qs");
+  box.innerHTML="";order=[];
+  QUIZ.questions.forEach((q,qi)=>{
+    const wrong=shuffle(q.options.filter(o=>!o.c)), right=q.options.find(o=>o.c), opts=[];
+    for(let k=0;k<4;k++)opts.push(k===pos[qi]?right:wrong.pop());
+    order.push(opts);
+    const fs=document.createElement("fieldset");fs.id="q"+qi;
+    let h=`<legend>Question ${qi+1} of ${QUIZ.questions.length}</legend><p class="tag">Skill: ${q.tag}</p><p class="stem" id="s${qi}">${q.stem}</p><div role="radiogroup" aria-labelledby="s${qi}">`;
+    opts.forEach((o,k)=>{h+=`<label class="opt" id="o${qi}_${k}"><input type="radio" name="q${qi}" value="${k}"><span class="ltr">${L[k]}.</span><span class="txt">${o.t}<span class="why" hidden></span></span></label>`});
+    h+=`</div><p class="verdict" hidden></p>`;
+    fs.innerHTML=h;box.appendChild(fs);
+  });
+}
+function grade(e){
+  e.preventDefault();
+  const msg=document.getElementById("msg"), n=QUIZ.questions.length, picks=[], missing=[];
+  for(let i=0;i<n;i++){const c=document.querySelector(`input[name=q${i}]:checked`);picks.push(c?+c.value:-1);if(!c)missing.push(i+1)}
+  if(missing.length){msg.textContent="Please answer every question before you submit. Still unanswered: "+missing.join(", ")+".";document.querySelector(`input[name=q${missing[0]-1}]`).focus();return}
+  msg.textContent="";
+  let score=0;const tags={};
+  QUIZ.questions.forEach((q,i)=>{
+    const opts=order[i], good=opts[picks[i]].c;if(good)score++;
+    tags[q.tag]=tags[q.tag]||[0,0];tags[q.tag][1]++;if(good)tags[q.tag][0]++;
+    opts.forEach((o,k)=>{
+      const el=document.getElementById(`o${i}_${k}`), why=el.querySelector(".why");
+      el.querySelector("input").disabled=true;
+      if(o.c){el.classList.add("right");why.innerHTML=`<b class="ok">✓ Correct answer.</b> ${o.w}`;why.hidden=false}
+      else if(k===picks[i]){el.classList.add("wrong");why.innerHTML=`<b class="no">✗ Your answer. Not correct.</b> ${o.w}`;why.hidden=false}
+      else{why.innerHTML=`<b>Not correct.</b> ${o.w}`;why.hidden=false}
+    });
+    const v=document.querySelector(`#q${i} .verdict`);v.hidden=false;v.className="verdict "+(good?"ok":"no");
+    v.textContent=good?`✓ You answered this correctly (${L[picks[i]]}).`:`✗ You chose ${L[picks[i]]}. The correct answer is ${L[opts.findIndex(o=>o.c)]}.`;
+  });
+  document.getElementById("scoreline").textContent=`${score} out of ${n} (${Math.round(score/n*100)}%)`;
+  const nm=document.getElementById("nm").value.trim(), d=new Date();
+  document.getElementById("who").textContent=(nm?nm+" · ":"")+"Completed "+d.toLocaleDateString(undefined,{year:"numeric",month:"long",day:"numeric"})+" at "+d.toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"});
+  document.getElementById("bytag").innerHTML=Object.entries(tags).map(([t,[a,b]])=>`<tr><th scope="row">${t}</th><td class="num">${a} of ${b}</td></tr>`).join("");
+  document.getElementById("nm").disabled=true;
+  document.getElementById("submit").hidden=true;document.getElementById("again").hidden=false;
+  const r=document.getElementById("result");r.hidden=false;r.scrollIntoView();r.focus();
+}
+function reset(){
+  document.getElementById("result").hidden=true;document.getElementById("submit").hidden=false;document.getElementById("again").hidden=true;
+  document.getElementById("nm").disabled=false;render();window.scrollTo(0,0);document.querySelector("h1").scrollIntoView();
+}
+document.getElementById("quiz").addEventListener("submit",grade);
+document.getElementById("again").addEventListener("click",reset);
+render();
+</script>
+</body>
+</html>
